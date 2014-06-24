@@ -1,1 +1,1 @@
-Welcome to the dev_notes wiki!
+This is my programmer-like diary.
