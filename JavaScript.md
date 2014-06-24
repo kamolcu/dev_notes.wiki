@@ -1,8 +1,10 @@
 ### Ensure the page is ready to be manipulated
 ```
-$( document ).ready(function() {
-    console.log( "ready!" );
-});
+<script type="text/javascript">
+    $( document ).ready(function() {
+        console.log( "ready!" );
+    });
+</script>
 ```
 Shorthand:
 ```
