@@ -3,7 +3,7 @@
 var dd = new Date('2014-07-01 12:09:35'); // does not work
 var dd = new Date('2014-07-01T12:09:35'); // works
 ```
-To create the date format string as above (using PHP) try:
+To create the date format string as above (using PHP):
 ```
 (new DateTime)->format('Y-m-d H:i:s');
 (new DateTime)->format('Y-m-d\TH:i:s'); // works for Safari
