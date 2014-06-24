@@ -1,3 +1,10 @@
+### Safari JavaScript date problem
+```
+var dd = new Date('2014-07-01 12:09:35'); // does not work
+var dd = new Date('2014-07-01T12:09:35'); // works
+```
+
+
 ### Ensure the page is ready to be manipulated
 ```
 <script type="text/javascript">
