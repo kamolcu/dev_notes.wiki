@@ -10,7 +10,7 @@ To create the date format string as above (using PHP):
 ```
 
 
-### Ensure the page is ready to be manipulated
+### Ensure the page is ready to be manipulated (jQuery)
 ```
 <script type="text/javascript">
     $( document ).ready(function() {
