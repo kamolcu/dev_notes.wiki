@@ -7,5 +7,13 @@ A state diagram can be drawn as a design logic (and is easy to understand) and t
 
 ### Components of an FSM
 Generally, FSM should have these components:
-1. State - represents current state meaningful name
-2. Transition - define relationship between current state and change target state.
+
+1. State - represents current state meaningful name.
+2. Transition - define a relationship between current state and change target state (can even be the current state itself), also in which condition to trigger the transition.
+3. Action - define what will happen if the transition is triggered. There are two types of action:
+ * Entry action - what to do when a transition entering a target state
+ * Leave action - what to do when a transition leaving a current state
+4. Guard - condition that bind to a transition. The guard value must be true to perform a transition.
+
+
+
