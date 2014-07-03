@@ -8,10 +8,27 @@
     * $this->at($index) - expects a method will be invoked at the given $index.
     * $this->exactly($count) - expects a method will be executed exactly as $count time specified.
 
-Examples:
+### Examples:
 Most of the choices are straightforward to use:
 ```
 $stub->expects($this->any())->...
+$stub->expects($this->never())->...
+$stub->expects($this->once())->...
+$stub->expects($this->atLeastOnce())->...
+$stub->expects($this->exactly(2))->...
+$stub->expects($this->exactly(0))->... // Same result as never
+```
 
+### Advance use of at()
+
+The example below expects a mock object to be called **read** at first and then **write** as second invokation.
+```
+$inputFile->expects($this->at(0))
+           ->method('read')
+           ->will($this->returnValue("3 4"));
+
+$inputFile->expects($this->at(1))
+           ->method('write')
+           ->will($this->identicalTo(24));
 
 ```
