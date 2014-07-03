@@ -24,6 +24,7 @@ interface PHPUnit_Framework_MockObject_MockObject
     * $this->atLeastOnce() - expects a method will be called at 1 to n time.
     * $this->at($index) - expects a method will be invoked at the given $index.
     * $this->exactly($count) - expects a method will be executed exactly as $count time specified.
+    * $this->atMost($allowedInvocations) - expects a method will be executed not more than allowedInvocations times.
 
 ### Examples:
 Most of the choices are straightforward to use:
@@ -34,6 +35,7 @@ $stub->expects($this->once())->...
 $stub->expects($this->atLeastOnce())->...
 $stub->expects($this->exactly(2))->...
 $stub->expects($this->exactly(0))->... // Same result as never
+$stub->expects($this->atMost(3))->...
 ```
 
 ### Advance use of at()
