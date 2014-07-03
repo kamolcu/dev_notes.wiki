@@ -1,5 +1,10 @@
-### PHPUnit_Framework_MockObject_MockBuilder -> getMock()
+There are three choices to get a mock object from MockBuilder class.
+* getMock()
+* getMockForTrait()
+* getMockForAbstractClass()
+
 Reference: Implementation of a **PHPUnit_Framework_MockObject_MockBuilder** class
+### PHPUnit_Framework_MockObject_MockBuilder -> getMock()
 ```php
     /**
      * Creates a mock object using a fluent interface.
