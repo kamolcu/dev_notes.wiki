@@ -9,7 +9,7 @@ There are two common ways to get a MockObject.
 ### Get mock object using getMock()
 
 
-```
+```php
 <?php
 require_once 'SomeClass.php';
 
@@ -35,7 +35,7 @@ class StubTest extends PHPUnit_Framework_TestCase
 
 ### Get mock object using getMockBuilder()
 
-```
+```php
 <?php
 require_once 'SomeClass.php';
 
