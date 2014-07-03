@@ -1,3 +1,32 @@
+### Useful command to retrieve db info
+```sql
+mysql> select user();
++----------------+
+| user()         |
++----------------+
+| root@localhost |
++----------------+
+1 row in set (0.41 sec)
+
+mysql> show variables;
+
+mysql> SHOW VARIABLES WHERE Variable_name = 'port';
++---------------+-------+
+| Variable_name | Value |
++---------------+-------+
+| port          | 3306  |
++---------------+-------+
+1 row in set (0.00 sec)
+
+mysql> SHOW VARIABLES WHERE Variable_name = 'hostname';
++-------------------+-------+
+| Variable_name     | Value |
++-------------------+-------+
+| hostname          | Dell  |
++-------------------+-------+
+1 row in set (0.00 sec)
+```
+
 ### Back up whole mysql database
 ```
 Pattern:
