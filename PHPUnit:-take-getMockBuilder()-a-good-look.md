@@ -3,7 +3,7 @@ There are three choices to get a mock object from MockBuilder class.
 * getMockForTrait()
 * getMockForAbstractClass()
 
-Reference: Implementation of a **PHPUnit_Framework_MockObject_MockBuilder** class
+Reference: Implementation of **PHPUnit_Framework_MockObject_MockBuilder** class
 ### PHPUnit_Framework_MockObject_MockBuilder -> getMock()
 ```php
     /**
