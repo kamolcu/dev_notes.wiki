@@ -4,6 +4,8 @@ References:
 > Limitations
 > Please note that final, private and static methods cannot be stubbed or mocked. They are ignored by PHPUnit's test double functionality and retain their original behavior.
 
+There are two common ways to get a MockObject.
+
 ### Get mock object using getMock()
 
 
