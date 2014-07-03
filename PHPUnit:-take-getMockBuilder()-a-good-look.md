@@ -78,7 +78,7 @@ Reference: Implementation of **PHPUnit_Framework_MockObject_MockBuilder** class
 * disableOriginalConstructor() - Disables the invocation of the original constructor.
 
 ### Real life example
-```
+```php
 $mysql_stub = $this->getMockBuilder('Pages_MySQL_Page')
                    ->setMethods(array('getByUrl'))
                    ->disableOriginalConstructor()
