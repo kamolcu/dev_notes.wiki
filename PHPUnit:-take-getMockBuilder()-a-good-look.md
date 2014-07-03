@@ -53,8 +53,8 @@ Reference: Implementation of a **PHPUnit_Framework_MockObject_MockBuilder** clas
 ```
 
 ### PHPUnit_Framework_MockObject_MockBuilder -> getMockForAbstractClass()
-```
-/**
+```php
+    /**
      * Creates a mock object for an abstract class using a fluent interface.
      *
      * @return PHPUnit_Framework_MockObject_MockObject
