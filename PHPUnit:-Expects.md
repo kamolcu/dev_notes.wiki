@@ -1,4 +1,21 @@
 ### Take a better look at expects()
+1. Method details from package name PHPUnit_MockObject - MockObject.php:
+``` php
+interface PHPUnit_Framework_MockObject_MockObject
+{
+   /**
+     * Registers a new expectation in the mock object and returns the match
+     * object which can be infused with further details.
+     *
+     * @param  PHPUnit_Framework_MockObject_Matcher_Invocation       $matcher
+     * @return PHPUnit_Framework_MockObject_Builder_InvocationMocker
+     */
+    public function expects(PHPUnit_Framework_MockObject_Matcher_Invocation $matcher);
+
+    ...
+    ...
+}
+```
 1. **expects()** takes PHPUnit_Framework_MockObject_Matcher_Invocation as only argument.
 2. Choices of what can be used as the expects() argument:
     * $this->once() - expects a method is executed exactly once.
