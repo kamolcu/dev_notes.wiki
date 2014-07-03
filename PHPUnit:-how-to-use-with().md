@@ -28,4 +28,10 @@ There are two common ways to use **with**
                     $this->stringContains('Something'),
                     $this->anything());
 
+    // Loosely check argument
+    // can use withAnyParameters()
+    $observer->expects($this->once())
+             ->method('reportError')
+             ->withAnyParameters();
+
 ```
