@@ -68,4 +68,3 @@ class StubTest extends PHPUnit_Framework_TestCase
     * $this->atLeastOnce() - expects a method will be called at 1 to n time.
     * $this->at($index) - expects a method will be invoked at the given $index.
     * $this->exactly($count) - expects a method will be executed exactly as $count time specified.
-3. 
