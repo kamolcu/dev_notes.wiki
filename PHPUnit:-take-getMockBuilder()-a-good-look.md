@@ -73,3 +73,14 @@ Reference: Implementation of **PHPUnit_Framework_MockObject_MockBuilder** class
         );
     }
 ```
+### Useful methods
+* disableAutoload() - Disables the use of class autoloading while creating the mock object.
+* disableOriginalConstructor() - Disables the invocation of the original constructor.
+
+### Real life example
+```
+$mysql_stub = $this->getMockBuilder('Pages_MySQL_Page')
+                   ->setMethods(array('getByUrl'))
+                   ->disableOriginalConstructor()
+                   ->getMock();
+```
