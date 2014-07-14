@@ -1,3 +1,4 @@
+```
 {
 	"color_scheme": "Packages/User/Solarized (Light) (SL).tmTheme",
 	"font_size": 16,
@@ -12,3 +13,4 @@
 	"word_wrap": true,
 	"wrap_width": 110
 }
+```
