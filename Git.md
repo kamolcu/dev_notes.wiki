@@ -55,4 +55,18 @@ $ git commit -a -c ORIG_HEAD             <--- (4)
 ***
 
 ### Undo a specific commit
-_will be update_
+
+Use **git revert** to revert some existing commits.
+
+```
+git revert HEAD^  <--- (1)
+
+git revert HEAD   <--- (2)
+```
+1. Revert changes done by parent commit of the latest commit (a commit before HEAD).
+2. Revert changes done by the latest commit. Also a new commit created.
+
+![git revert image](https://drive.google.com/uc?id=0B926PQMmI6vkeFZnZzBnalBGZEE)
+
+Above image is an example of git revert command asking for new commit message.
+
