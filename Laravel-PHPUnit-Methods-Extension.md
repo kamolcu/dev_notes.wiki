@@ -20,11 +20,13 @@ public function callSecure()
 ...
 // Call a controller action and return the Response.
 public function action($method, $action, $wildcards = array(), 
-$parameters = array(), $files = array(), $server = array(), $content = null, $changeHistory = true)
+$parameters = array(), $files = array(), $server = array(), 
+$content = null, $changeHistory = true)
 ...
 // Call a named route and return the Response.
 public function route($method, $name, $routeParameters = array(), 
-$parameters = array(), $files = array(), $server = array(), $content = null, $changeHistory = true)
+$parameters = array(), $files = array(), $server = array(), 
+$content = null, $changeHistory = true)
 ...
 // Assert that the client response has an OK status code.
 public function assertResponseOk()
@@ -45,12 +47,35 @@ public function assertViewMissing($key)
 public function assertRedirectedTo($uri, $with = array())
 ...
 // Assert whether the client was redirected to a given route.
-public function assertRedirectedToRoute($name, $parameters = array(), $with = array())
+public function assertRedirectedToRoute($name, $parameters = array(),
+$with = array())
 ...
 // Assert whether the client was redirected to a given action.
-public function assertRedirectedToAction($name, $parameters = array(), $with = array())
+public function assertRedirectedToAction($name, $parameters = array(), 
+$with = array())
 ...
 // Assert that the session has a given list of values.
 public function assertSessionHas($key, $value = null)
+...
+// Assert that the session has a given list of values.
+public function assertSessionHasAll(array $bindings)
+...
+// Assert that the session has errors bound.
+public function assertSessionHasErrors($bindings = array(), $format = null)
+...
+// Assert that the session has old input.
+public function assertHasOldInput()
+...
+// Set the session to the given array.
+public function session(array $data)
+...
+// Flush all of the current session data.
+public function flushSession()
+...
+// Set the currently logged in user for the application.
+public function be(UserInterface $user, $driver = null)
+...
+// Seed a given database connection.
+public function seed($class = 'DatabaseSeeder')
 ...
 ```
