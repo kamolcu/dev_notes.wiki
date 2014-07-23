@@ -81,22 +81,36 @@ $actualClassOrObject, $message = '', $delta = 0.0, $maxDepth = 10,
 $canonicalize = false, $ignoreCase = false)
 ...
 // Asserts that two variables are not equal.
-
+public static function assertNotEquals($expected, $actual, $message = '', 
+$delta = 0.0, $maxDepth = 10, $canonicalize = false, $ignoreCase = false)
+...
 // Asserts that a variable is not equal to an attribute of an object.
-
+public static function assertAttributeNotEquals($expected, $actualAttributeName, 
+$actualClassOrObject, $message = '', $delta = 0.0, $maxDepth = 10, 
+$canonicalize = false, $ignoreCase = false)
+...
 // Asserts that a variable is empty.
-
+public static function assertEmpty($actual, $message = '')
+...
 // Asserts that a static attribute of a class or an attribute of an object
 // is empty.
-
+public static function assertAttributeEmpty($haystackAttributeName, 
+$haystackClassOrObject, $message = '')
+...
 // Asserts that a variable is not empty.
-
+public static function assertNotEmpty($actual, $message = '')
+...
 // Asserts that a static attribute of a class or an attribute of an object
 // is not empty.
-
+ public static function assertAttributeNotEmpty($haystackAttributeName, 
+$haystackClassOrObject, $message = '')
+...
 // Asserts that a value is greater than another value.
-
+public static function assertGreaterThan($expected, $actual, $message = '')
+...
 // Asserts that an attribute is greater than another value.
-
+public static function assertAttributeGreaterThan($expected, 
+$actualAttributeName, $actualClassOrObject, $message = '')
+...
 
 ```
