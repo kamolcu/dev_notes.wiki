@@ -1,4 +1,10 @@
+### User settings
 /Packages/User/Preferences.sublime-settings
+
+The line  ``"word_separators": "./\\()\"'-:,.;<>~!@#%^&*|+=[]{}`~?",``
+
+is customized to facilitate PHP develoment.
+
 ```json
 {
 	"color_scheme": "Packages/User/Solarized (Light) (SL).tmTheme",
@@ -16,7 +22,10 @@
 }
 ```
 
+### Sublime Linter extension configuration
+
 /Packages/User/SublimeLinter.sublime-settings
+
 ```json
 {
     "user": {
@@ -73,7 +82,10 @@
 }
 ```
 
+### CodeFormatter extension configuration
+
 /Packages/User/CodeFormatter.sublime-settings
+
 ```json
 {
     "codeformatter_php_options":
@@ -102,7 +114,7 @@
 }
 ```
 
-Sublime Text 2 - single user license
+### Sublime Text 2 - single user license
 
 Registered name - tmcman
 
