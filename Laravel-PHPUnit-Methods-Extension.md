@@ -19,10 +19,12 @@ public function call()
 public function callSecure()
 ...
 // Call a controller action and return the Response.
-public function action($method, $action, $wildcards = array(), $parameters = array(), $files = array(), $server = array(), $content = null, $changeHistory = true)
+public function action($method, $action, $wildcards = array(), 
+$parameters = array(), $files = array(), $server = array(), $content = null, $changeHistory = true)
 ...
 // Call a named route and return the Response.
-public function route($method, $name, $routeParameters = array(), $parameters = array(), $files = array(), $server = array(), $content = null, $changeHistory = true)
+public function route($method, $name, $routeParameters = array(), 
+$parameters = array(), $files = array(), $server = array(), $content = null, $changeHistory = true)
 ...
 // Assert that the client response has an OK status code.
 public function assertResponseOk()
