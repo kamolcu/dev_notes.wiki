@@ -233,6 +233,36 @@ public static function assertNotInstanceOf($expected, $actual, $message = '')
 public static function assertAttributeNotInstanceOf($expected, 
 $attributeName, $classOrObject, $message = '')
 ...
-
+// Asserts that a variable is of a given type.
+public static function assertInternalType($expected, $actual, $message = '')
+...
+// Asserts that an attribute is of a given type.
+public static function assertAttributeInternalType($expected, 
+$attributeName, $classOrObject, $message = '')
+...
+// Asserts that a variable is not of a given type.
+public static function assertNotInternalType($expected, $actual, $message = '')
+...
+// Asserts that an attribute is of a given type.
+public static function assertAttributeNotInternalType($expected, 
+$attributeName, $classOrObject, $message = '')
+...
+// Asserts that a string matches a given regular expression.
+public static function assertRegExp($pattern, $string, $message = '')
+...
+// Asserts that a string does not match a given regular expression.
+public static function assertNotRegExp($pattern, $string, $message = '')
+...
+// Assert that the size of two arrays (or `Countable` or `Traversable` objects)
+// is the same.
+public static function assertSameSize($expected, $actual, $message = '')
+...
+// Assert that the size of two arrays (or `Countable` or `Traversable` objects)
+// is not the same.
+public static function assertNotSameSize($expected, $actual, $message = '')
+...
+// Asserts that a string matches a given format string.
+public static function assertStringMatchesFormat($format, $string, $message = '')
+...
 
 ```
