@@ -23,28 +23,63 @@ $haystackClassOrObject, $message = '', $ignoreCase = false,
 $checkForObjectIdentity = true, $checkForNonObjectIdentity = false)
 ...
 // Asserts that a haystack does not contain a needle.
-
+public static function assertNotContains($needle, $haystack, $message = '', 
+$ignoreCase = false, $checkForObjectIdentity = true, 
+$checkForNonObjectIdentity = false)
+...
 // Asserts that a haystack that is stored in a static attribute of a class
 // or an attribute of an object does not contain a needle.
-
+public static function assertAttributeNotContains($needle, $haystackAttributeName,
+ $haystackClassOrObject, $message = '', $ignoreCase = false, 
+$checkForObjectIdentity = true, $checkForNonObjectIdentity = false)
+...
 // Asserts that a haystack contains only values of a given type.
-
+public static function assertContainsOnly($type, $haystack, 
+$isNativeType = null, $message = '')
+...
 // Asserts that a haystack contains only instances of a given classname
-
-
+public static function assertContainsOnlyInstancesOf($classname, $haystack, $message = '')
+...
 // Asserts that a haystack that is stored in a static attribute of a class
 // or an attribute of an object contains only values of a given type.
-
+public static function assertAttributeContainsOnly($type, $haystackAttributeName, 
+$haystackClassOrObject, $isNativeType = null, $message = '')
+...
 // Asserts that a haystack does not contain only values of a given type.
-
+public static function assertNotContainsOnly($type, $haystack, 
+$isNativeType = null, $message = '')
+...
 // Asserts that a haystack that is stored in a static attribute of a class
 // or an attribute of an object does not contain only values of a given
 // type.
-
+public static function assertAttributeNotContainsOnly($type, $haystackAttributeName, 
+$haystackClassOrObject, $isNativeType = null, $message = '')
+...
+// Asserts the number of elements of an array, Countable or Traversable.
+public static function assertCount($expectedCount, $haystack, $message = '')
+...
+// Asserts the number of elements of an array, Countable or Traversable
+// that is stored in an attribute.
+public static function assertAttributeCount($expectedCount, $haystackAttributeName, 
+$haystackClassOrObject, $message = '')
+...
+// Asserts the number of elements of an array, Countable or Traversable.
+public static function assertNotCount($expectedCount, $haystack, $message = '')
+...
+// Asserts the number of elements of an array, Countable or Traversable
+// that is stored in an attribute.
+public static function assertAttributeNotCount($expectedCount, $haystackAttributeName, 
+$haystackClassOrObject, $message = '')
+...
 // Asserts that two variables are equal.
-
+public static function assertEquals($expected, $actual, $message = '', 
+$delta = 0.0, $maxDepth = 10, $canonicalize = false, $ignoreCase = false)
+...
 // Asserts that a variable is equal to an attribute of an object.
-
+public static function assertAttributeEquals($expected, $actualAttributeName, 
+$actualClassOrObject, $message = '', $delta = 0.0, $maxDepth = 10, 
+$canonicalize = false, $ignoreCase = false)
+...
 // Asserts that two variables are not equal.
 
 // Asserts that a variable is not equal to an attribute of an object.
