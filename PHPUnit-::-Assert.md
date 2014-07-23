@@ -137,4 +137,102 @@ $actualAttributeName, $actualClassOrObject, $message = '')
 public static function assertFileEquals($expected, $actual, $message = '', 
 $canonicalize = false, $ignoreCase = false)
 ...
+// Asserts that the contents of one file is not equal to the contents of
+// another file.
+public static function assertFileNotEquals($expected, $actual, $message = '', 
+$canonicalize = false, $ignoreCase = false)
+...
+// Asserts that the contents of a string is equal
+// to the contents of a file.
+public static function assertStringEqualsFile($expectedFile, 
+$actualString, $message = '', $canonicalize = false, $ignoreCase = false)
+...
+// Asserts that the contents of a string is not equal
+// to the contents of a file.
+public static function assertStringNotEqualsFile($expectedFile, 
+$actualString, $message = '', $canonicalize = false, $ignoreCase = false)
+...
+// Asserts that a file exists.
+public static function assertFileExists($filename, $message = '')
+...
+// Asserts that a file does not exist.
+public static function assertFileNotExists($filename, $message = '')
+...
+// Asserts that a condition is true.
+public static function assertTrue($condition, $message = '')
+...
+// Asserts that a condition is not true.
+public static function assertNotTrue($condition, $message = '')
+...
+// Asserts that a condition is false.
+public static function assertFalse($condition, $message = '')
+...
+// Asserts that a condition is not false.
+public static function assertNotFalse($condition, $message = '')
+...
+// Asserts that a variable is not null.
+public static function assertNotNull($actual, $message = '')
+...
+// Asserts that a variable is null.
+public static function assertNull($actual, $message = '')
+// Asserts that a class has a specified attribute.
+public static function assertClassHasAttribute($attributeName, 
+$className, $message = '')
+...
+// Asserts that a class does not have a specified attribute.
+public static function assertClassNotHasAttribute($attributeName, 
+$className, $message = '')
+...
+// Asserts that a class has a specified static attribute.
+public static function assertClassHasStaticAttribute($attributeName, 
+$className, $message = '')
+...
+// Asserts that a class does not have a specified static attribute.
+public static function assertClassNotHasStaticAttribute($attributeName, 
+$className, $message = '')
+...
+// Asserts that an object has a specified attribute.
+public static function assertObjectHasAttribute($attributeName, 
+$object, $message = '')
+...
+// Asserts that an object does not have a specified attribute.
+public static function assertObjectNotHasAttribute($attributeName, 
+$object, $message = '')
+...
+// Asserts that two variables have the same type and value.
+// Used on objects, it asserts that two variables reference
+// the same object.
+public static function assertSame($expected, $actual, $message = '')
+...
+// Asserts that a variable and an attribute of an object have the same type
+// and value.
+public static function assertAttributeSame($expected, $actualAttributeName, 
+$actualClassOrObject, $message = '')
+...
+// Asserts that two variables do not have the same type and value.
+// Used on objects, it asserts that two variables do not reference
+// the same object.
+public static function assertNotSame($expected, $actual, $message = '')
+...
+// Asserts that a variable and an attribute of an object do not have the
+// same type and value.
+public static function assertAttributeNotSame($expected, $actualAttributeName, 
+$actualClassOrObject, $message = '')
+...
+// Asserts that a variable is of a given type.
+public static function assertInstanceOf($expected, $actual, $message = '')
+...
+// Asserts that an attribute is of a given type.
+public static function assertAttributeInstanceOf($expected, 
+$attributeName, $classOrObject, $message = '')
+...
+// Asserts that a variable is not of a given type.
+public static function assertNotInstanceOf($expected, $actual, $message = '')
+...
+// Asserts that an attribute is of a given type.
+public static function assertAttributeNotInstanceOf($expected, 
+$attributeName, $classOrObject, $message = '')
+...
+
+
 ```
