@@ -9,7 +9,7 @@ use Illuminate\Auth\UserInterface;
 
 abstract class TestCase extends \PHPUnit_Framework_TestCase {
 ...
-
+// Refresh the application instance.
 protected function refreshApplication()
 ...
 // Call the given URI and return the Response.
