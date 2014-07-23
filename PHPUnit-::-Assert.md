@@ -112,5 +112,29 @@ public static function assertGreaterThan($expected, $actual, $message = '')
 public static function assertAttributeGreaterThan($expected, 
 $actualAttributeName, $actualClassOrObject, $message = '')
 ...
-
+// Asserts that a value is greater than or equal to another value.
+public static function assertGreaterThanOrEqual($expected, $actual, $message = '')
+...
+// Asserts that an attribute is greater than or equal to another value.
+public static function assertAttributeGreaterThanOrEqual($expected, 
+$actualAttributeName, $actualClassOrObject, $message = '')
+...
+// Asserts that a value is smaller than another value.
+public static function assertLessThan($expected, $actual, $message = '')
+...
+// public static function assertAttributeLessThan($expected, 
+$actualAttributeName, $actualClassOrObject, $message = '')
+...
+// Asserts that a value is smaller than or equal to another value.
+public static function assertLessThanOrEqual($expected, $actual, $message = '')
+...
+// Asserts that an attribute is smaller than or equal to another value.
+public static function assertAttributeLessThanOrEqual($expected, 
+$actualAttributeName, $actualClassOrObject, $message = '')
+...
+// Asserts that the contents of one file is equal to the contents of another
+// file.
+public static function assertFileEquals($expected, $actual, $message = '', 
+$canonicalize = false, $ignoreCase = false)
+...
 ```
