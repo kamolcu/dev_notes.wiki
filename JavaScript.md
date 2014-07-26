@@ -1,10 +1,14 @@
 ### Safari JavaScript date problem
-```
-var dd = new Date('2014-07-01 12:09:35'); // does not work
-var dd = new Date('2014-07-01T12:09:35'); // works
+Reference: [Date parsing in javascript is different between safari and chrome](http://stackoverflow.com/questions/6427204/date-parsing-in-javascript-is-different-between-safari-and-chrome)
+
+The approach below will work with all major browser including Safari.
+```JS
+var inputDateString = '2014-07-14T00:14:23';
+var timeArray = inputDateString.split(/[^0-9]/);
+var timeArray = new Date(timeArray[0], timeArray[1] - 1, timeArray[2], timeArray[3], timeArray[4], timeArray[5]);
 ```
 To create the date format string as above (using PHP):
-```
+```PHP
 (new DateTime)->format('Y-m-d H:i:s');
 (new DateTime)->format('Y-m-d\TH:i:s'); // works for Safari
 ```
