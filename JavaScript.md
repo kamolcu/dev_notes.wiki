@@ -5,7 +5,8 @@ The approach below will work with all major browser including Safari.
 ```JS
 var inputDateString = '2014-07-14T00:14:23';
 var timeArray = inputDateString.split(/[^0-9]/);
-var timeArray = new Date(timeArray[0], timeArray[1] - 1, timeArray[2], timeArray[3], timeArray[4], timeArray[5]);
+var timeArray = new Date(timeArray[0], timeArray[1] - 1, timeArray[2], 
+timeArray[3], timeArray[4], timeArray[5]);
 ```
 To create the date format string as above (using PHP):
 ```PHP
