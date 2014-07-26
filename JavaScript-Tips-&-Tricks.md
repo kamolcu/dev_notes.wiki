@@ -1,3 +1,15 @@
+### IE 8 - window.location.origin
+Reference: [A FIX FOR WINDOW.LOCATION.ORIGIN IN INTERNET EXPLORER](http://tosbourn.com/a-fix-for-window-location-origin-in-internet-explorer/)
+
+```JS
+if (!window.location.origin) {
+  window.location.origin = window.location.protocol + "//" 
+  + window.location.hostname + (window.location.port ? ':' 
+  + window.location.port: '');
+}
+```
+
+
 ### Safari JavaScript date problem
 Reference: [Date parsing in javascript is different between safari and chrome](http://stackoverflow.com/questions/6427204/date-parsing-in-javascript-is-different-between-safari-and-chrome)
 
