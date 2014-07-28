@@ -69,7 +69,9 @@ C:\bin>echo @php "%~dp0composer.phar" %*>composer.bat
 
 ### Install composer dependency globally
 See the package that you want to install via composer globally at [packagist](https://packagist.org/).
+
 For example: [https://packagist.org/packages/phpunit/phpunit](https://packagist.org/packages/phpunit/phpunit)
+
 _Recommend to use a fix version to better control software configurations._
 
 ```
