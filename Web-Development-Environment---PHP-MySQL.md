@@ -33,3 +33,36 @@ xdebug.collect_return=On
 xdebug.collect_params=2
 xdebug.trace_format=0
 ```
+
+### Composer installation
+[Visit the link for Composer installation step-by-step](https://getcomposer.org/doc/00-intro.md)
+
+
+**Installation - *nix#**
+```
+curl -sS https://getcomposer.org/installer | php
+
+Globally
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar /usr/local/bin/composer
+
+Globally (on OSX via homebrew)
+brew update
+brew tap homebrew/homebrew-php
+brew tap homebrew/dupes
+brew tap homebrew/versions
+brew install php55-intl
+brew install homebrew/php/composer
+```
+
+**Installation - Windows**
+```
+Manual Installation#
+Change to a directory on your PATH and run the install snippet to download composer.phar:
+C:\Users\username>cd C:\bin
+C:\bin>php -r "readfile('https://getcomposer.org/installer');" | php
+
+Create a new composer.bat file alongside composer.phar:
+C:\bin>echo @php "%~dp0composer.phar" %*>composer.bat
+
+```
