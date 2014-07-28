@@ -1,5 +1,7 @@
-### PHP 5.4.30
-[Download PHP 5.4.30 Wondows x86 Thread Safe](https://drive.google.com/uc?id=0B2BLuRGP3E2qX0gydlVxNEFqUmc)
+### PHP 5.4.30 and XDebug 2.2.5
+[Download PHP 5.4.30 Windows x86 Thread Safe](https://drive.google.com/uc?id=0B2BLuRGP3E2qX0gydlVxNEFqUmc)
+
+[Download XDebug 2.2.5 for Windows](https://drive.google.com/file/d/0B2BLuRGP3E2qZjRraDRBeVNQVXc/edit?usp=sharing)
 
 ### Checking PHP version
 ```
