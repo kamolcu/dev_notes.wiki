@@ -76,4 +76,11 @@ _Recommend to use a fix version to better control software configurations._
 
 ```
 composer global require phpunit/phpunit=4.1.4
+composer global require phpunit/phpunit-mock-objects=2.1.5
+composer global require phpmd/phpmd=2.0.0
+composer global require phpunit/phpunit-selenium=1.3.3
+composer global require phpunit/phpunit-story=1.0.2
+composer global require phpunit/phpunit-skeleton-generator=2.0.1
+composer global require phpunit/dbunit=1.3.1
+composer global require phpunit/phpcov=2.0.1
 ```
