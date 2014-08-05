@@ -27,14 +27,17 @@ In unit test code, use App::singleton() to dynamically bind mock object before t
 // app/tests/YourTestClass.php
 
 public function testMyClass(){
-    // -- The code below will give a mock object that return $mockResult to caller
-    // when the 'myTestMethod' is called 
+    // -- The code below will give a mock object that return 
+    // $mockResult to caller when the 'myTestMethod' is called
     $mockResult = array('fake result');
     App::singleton('YourClassInterface', function($mockResult)
-        $mock = $this->$this->getMockBuilder('YourRealClass')->setMethods(array(
-                'myTestMethod'))->getMock();
+        $mock = $this->getMockBuilder('YourRealClass')
+                ->setMethods(array('myTestMethod'))
+                ->getMock();
         // Set expectation
-        $mock->expects($this->once())->method('myTestMethod')->will($this->returnValue($mockResult));
+        $mock->expects($this->once())
+             ->method('myTestMethod')
+             ->will($this->returnValue($mockResult));
         return $mock;
     );
     // -- end of create a mock object code
