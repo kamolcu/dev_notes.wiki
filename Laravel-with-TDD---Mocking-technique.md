@@ -8,7 +8,7 @@ Secondly, Laravel has [IoC](http://laravel.com/docs/ioc) container out-of-the-bo
 ### Real life usage with PHPUnit Mock Object
 You may create a file under app/start name **binded.php**
 ```php
-// binded.php
+// app/start/binded.php
 App::bind('YourClassInterface', 'YourRealClass');
 ```
 Link binded.php file to be known globally by adding `require __DIR__.'/binded.php';` at the end of app/start/global.php
@@ -22,4 +22,26 @@ require app_path().'/filters.php';
 require __DIR__.'/binded.php';
 ```
 
+In unit test code, use App::singleton() to dynamically bind mock object before the target object will be called. Using App::singleton() ensures that the mock object will be used. In some cases, App::bind() does not work.
+```php
+// app/tests/YourTestClass.php
 
+public function testMyClass(){
+    // -- The code below will give a mock object that return $mockResult to caller
+    // when the 'myTestMethod' is called 
+    $mockResult = array('fake result');
+    App::singleton('YourClassInterface', function($mockResult)
+        $mock = $this->$this->getMockBuilder('YourRealClass')->setMethods(array(
+                'myTestMethod'))->getMock();
+        // Set expectation
+        $mock->expects($this->once())->method('myTestMethod')->will($this->returnValue($mockResult));
+        return $mock;
+    );
+    // -- end of create a mock object code
+
+    // Star test code
+    $aClassWrapper = new ClassWrapper();
+    $actual = $aClassWrapper->callMyTestMethod();
+    $this->assertEquals($mockResult, $actual);
+}
+```
