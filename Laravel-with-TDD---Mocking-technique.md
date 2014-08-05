@@ -43,8 +43,20 @@ public function testMyClass(){
     // -- end of create a mock object code
 
     // Star test code
+    // (See ClassWrapper implementation next)
     $aClassWrapper = new ClassWrapper();
-    $actual = $aClassWrapper->callMyTestMethod();
+    $actual = $aClassWrapper->callMyTestMethod(); 
     $this->assertEquals($mockResult, $actual);
+}
+```
+In ClassWrapper class must implement something like this:
+```php
+class ClassWrapper{
+    public function callMyTestMethod(){
+        // Dependency injection can be done
+        // via App::make()
+        $obj = App::make('YourClassInterface');
+        return $obj->myTestMethod();
+    }
 }
 ```
