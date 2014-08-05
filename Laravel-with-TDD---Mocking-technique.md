@@ -6,3 +6,15 @@ First of all, what does **real** unit test mean?
 Secondly, Laravel has [IoC](http://laravel.com/docs/ioc) container out-of-the-box. It provides a powerful mechanism to remove hard-coded class dependencies - dependency injection. Instead, the dependencies are injected at run-time, allowing for greater flexibility as dependency implementations may be swapped easily.
 
 ### Real life usage with PHPUnit Mock Object
+You may create a file under app/start name **binded.php**
+```php
+// binded.php
+App::bind('YourClassInterface', 'YourRealClass');
+```
+Link binded.php file to be known globally by adding `require __DIR__.'/binded.php';` at the end of app/start/global.php
+```php
+require app_path().'/filters.php';
+
+// Add binded.php linking here
+require __DIR__.'/binded.php';
+```
