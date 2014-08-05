@@ -13,6 +13,7 @@ App::bind('YourClassInterface', 'YourRealClass');
 ```
 Link binded.php file to be known globally by adding `require __DIR__.'/binded.php';` at the end of app/start/global.php
 ```php
+// app/start/global.php
 ...
 ...
 require app_path().'/filters.php';
