@@ -1,8 +1,20 @@
 ### Good articles:
 [PHP Security](http://phpsecurity.readthedocs.org/en/latest/Input-Validation.html)
 
+[PHP isset() vs empty() vs is_null()](http://techtalk.virendrachandak.com/php-isset-vs-empty-vs-is_null/)
+
+### How to use empty
+[official empty manual](http://php.net/manual/en/function.empty.php)
+
+`empty — Determine whether a variable is empty`
+In other words, it will return true if the variable is an empty string, false, array(), NULL, “0?, 0, and an unset variable.
+
+```php
+
+```
+
 ### How to use isset
-[isset manual](http://php.net/manual/en/function.isset.php)
+[official isset manual](http://php.net/manual/en/function.isset.php)
 
 `isset — Determine if a variable is set and is not NULL`
 
