@@ -12,8 +12,9 @@ In other words, it will return true if the variable is an empty string, false, a
 ```php
 $var = '';
 empty($var); // true
-$var = '';
+$var = false;
 empty($var); // true
+$var = array();
 empty($var); // true
 ```
 
