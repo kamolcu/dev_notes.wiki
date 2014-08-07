@@ -7,6 +7,9 @@
 ```php
 isset($noDeclare); // false
 
+$nullVar = null;
+isset($nullVar); // false
+
 $variable = array();
 isset($variable); // true
 isset($variable[0]); // false
@@ -16,5 +19,9 @@ isset($variable[0]); // false
 isset($variable[1]); // true
 isset($variable['1']); // true
 
+// isset can take more than one argument
+$a = '';
+$b = array();
+isset($a, $b); // true
 
 ```
