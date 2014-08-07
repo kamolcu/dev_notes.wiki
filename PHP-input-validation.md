@@ -91,3 +91,5 @@ isset($a, $b); // true
 
 ### PHP Input validation functions you should know
 [is_null()](http://php.net/manual/en/function.is-null.php)
+
+[is_object](http://th1.php.net/manual/en/function.is-object.php)
