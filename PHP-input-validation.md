@@ -16,6 +16,10 @@ $var = false;
 empty($var); // true
 $var = array();
 empty($var); // true
+$var = null;
+empty($var); // true
+$var = 0;
+empty($var); // true
 ```
 
 ### How to use isset
