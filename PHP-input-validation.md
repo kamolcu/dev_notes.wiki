@@ -20,6 +20,8 @@ $var = null;
 empty($var); // true
 $var = 0;
 empty($var); // true
+
+empty($noDeclare); // true
 ```
 
 ### How to use isset
