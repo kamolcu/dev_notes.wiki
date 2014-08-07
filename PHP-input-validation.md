@@ -10,7 +10,11 @@
 In other words, it will return true if the variable is an empty string, false, array(), NULL, “0?, 0, and an unset variable.
 
 ```php
-
+$var = '';
+empty($var); // true
+$var = '';
+empty($var); // true
+empty($var); // true
 ```
 
 ### How to use isset
