@@ -1,4 +1,13 @@
 ### How to check your OS and system resources
+
+**cat /etc/*release***
+
+**cat /proc/meminfo**
+
+**cat /proc/cpuinfo**
+
+**cat /proc/version**
+
 ```
 $>uname -a
 Linux <server name> 2.6.32-279.9.1.el6.i686 #1 SMP Tue Sep 25 20:26:47 UTC 2012 i686 i686 i386 GNU/Linux
