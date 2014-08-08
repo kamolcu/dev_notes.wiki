@@ -1,7 +1,7 @@
 ### Useful commands for PHP
-```php -v```
-
 ```
+php -v
+Output:
 PHP 5.4.31 (cli) (built: Aug  7 2014 16:01:36)
 Copyright (c) 1997-2014 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2014 Zend Technologies
@@ -9,9 +9,7 @@ Zend Engine v2.4.0, Copyright (c) 1998-2014 Zend Technologies
 
 ```
 php -i | grep php.ini
-```
-
-```
+Output:
 Configuration File (php.ini) Path => /usr/local/lib
 ```
 
