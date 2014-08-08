@@ -1,8 +1,12 @@
 ### How to check your OS and system resources
+```uname -a```
 
 ```cat /etc/*release*```
+
 ```cat /proc/meminfo```
+
 ```cat /proc/cpuinfo```
+
 ```cat /proc/version```
 
 ```
