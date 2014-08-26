@@ -1,15 +1,14 @@
 http://portablepython.com/wiki/PortablePython3.2.5.1/
 also python 2.7.6.1
 
-installation configure select only necessary components
+installation configure select only necessary components to optimize footprint
 
 
 https://github.com/bungeshea/GitPortable
 
-set environment
+When call to python or git, use absolute path to the executable files.
 
-updater script - git pull
-main working script - cylon
-
-
+updater script - git pull https://github.com/kamolcu/cylon-portable
+real_run.bat
+real_updator.bat
 
