@@ -9,6 +9,8 @@ https://github.com/bungeshea/GitPortable
 When call to python or git, use absolute path to the executable files.
 
 updater script - git pull https://github.com/kamolcu/cylon-portable
+
 real_run.bat
+
 real_updator.bat
 
