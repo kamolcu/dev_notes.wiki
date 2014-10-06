@@ -18,7 +18,8 @@ is customized to facilitate PHP develoment.
 	"trim_trailing_white_space_on_save": true,
 	"word_separators": "./\\()\"'-:,.;<>~!@#%^&*|+=[]{}`~?",
 	"word_wrap": true,
-	"wrap_width": 110
+	"wrap_width": 110,
+        "folder_exclude_patterns": [".svn", ".git", ".hg", "CVS", "storage/views", "vendor"]
 }
 ```
 
