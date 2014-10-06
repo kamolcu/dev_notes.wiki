@@ -19,7 +19,7 @@ is customized to facilitate PHP develoment.
 	"word_separators": "./\\()\"'-:,.;<>~!@#%^&*|+=[]{}`~?",
 	"word_wrap": true,
 	"wrap_width": 110,
-        "folder_exclude_patterns": [".svn", ".git", ".hg", "CVS", "storage/views", "vendor"]
+    "folder_exclude_patterns": [".svn", ".git", ".hg", "CVS", "storage/views", "vendor"]
 }
 ```
 
