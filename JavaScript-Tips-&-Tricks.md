@@ -1,3 +1,20 @@
+### JavaScript RegEx and utilities functions
+```JS
+// YYYY-MM-DD
+var myRegex = /([0-9]{4})-([0-9]{2})-([0-9]{2})/;
+var match = myRegex.exec('2014-07-12');
+var year = match[1]; // 2014
+var month = match[2]; // 07
+var day = match[3]; // 12
+
+function addDays(theDate, days) {
+    return new Date(theDate.getTime() + days*24*60*60*1000);
+}
+function formatTwoDigits(input){
+    return ("0" + input).slice(-2);
+}
+```
+
 ### IE 8 - window.location.origin
 Reference: [A FIX FOR WINDOW.LOCATION.ORIGIN IN INTERNET EXPLORER](http://tosbourn.com/a-fix-for-window-location-origin-in-internet-explorer/)
 
